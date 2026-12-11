@@ -81,8 +81,8 @@ img{max-width:100%;display:block}
 <div class="ctas"><a class="btn p" href="#work">See the work</a><a class="btn" href="#contact">Contact me</a></div>
 </div>
 <div class="sheets">
-<button class="sheet s2" data-src="img/firm-overview.jpg" data-cap="Firm.com revamp: design overview"><img src="img/firm-overview.jpg" alt="Firm.com revamp design overview sheet"><span class="tag">Firm.com revamp</span></button>
-<button class="sheet s1" data-src="img/co-overview.jpg" data-cap="Restaurant payments website: design overview"><img src="img/co-overview.jpg" alt="Restaurant payments website design overview sheet"><span class="tag">Restaurant payments</span></button>
+<button class="sheet s2" data-src="firm-overview.jpg" data-cap="Firm.com revamp: design overview"><img src="firm-overview.jpg" alt="Firm.com revamp design overview sheet"><span class="tag">Firm.com revamp</span></button>
+<button class="sheet s1" data-src="co-overview.jpg" data-cap="Restaurant payments website: design overview"><img src="co-overview.jpg" alt="Restaurant payments website design overview sheet"><span class="tag">Restaurant payments</span></button>
 </div>
 </div></header>
 
@@ -331,7 +331,7 @@ const co=[
 ["co-menu","Digital menu","Scan, browse, enjoy and dashboard"],
 ["co-system","Design system","Colours, type, buttons, icons"],
 ["co-overview","Design overview","Guest journey and merchant tools"]];
-const fr=a=>a.map(([f,t,s])=>`<figure class="frame"><button type="button" data-src="img/${f}.jpg" data-cap="${t}"><img loading="lazy" src="img/${f}.jpg" alt="${t}"></button><figcaption>${t}<small>${s}</small></figcaption></figure>`).join('');
+const fr=a=>a.map(([f,t,s])=>`<figure class="frame"><button type="button" data-src="${f}.jpg" data-cap="${t}"><img loading="lazy" src="${f}.jpg" alt="${t}"></button><figcaption>${t}<small>${s}</small></figcaption></figure>`).join('');
 document.getElementById('g-firm').innerHTML=fr(firm);
 document.getElementById('g-co').innerHTML=fr(co);
 
